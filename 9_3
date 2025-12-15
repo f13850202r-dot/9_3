@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+main()
+{
+enum ashia{sang,kaghaz,gheychi};
+ashia a,b;
+cout<<"enter two ashia:";
+cin>>a>>b;
+if(a==sang)
+{if(b==kaghaz)cout<<"sang maghlob kaghaz";
+if(b==gheychi)cout<<"gheychi maghlob sang"; }
+if(a==kaghaz)
+{if(b==sang) cout<<"sang maghlob kaghaz";
+if(b==gheychi)cout<<"kaghaz maghlob gheychi"; }
+if(a==gheychi)
+{if(b==sang) cout<<"gheychi maghlob sang";
+if(b==kaghaz) cout<<"kaghaz maghlob gheychi"; }
+else cout<<"error";
+}
